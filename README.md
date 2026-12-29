@@ -8,9 +8,14 @@ A [Windhawk](https://windhawk.net) mod that turns the Windows 11 taskbar into a 
 
 - Widgets, Start, apps, tray icons and clock on one rounded background
 - Auto-hide, without changing your Windows setting
-- Quick Settings, calendar, hidden icons and Widgets open next to the bar
+- Quick Settings, calendar, hidden icons and Widgets open next to the bar (on secondary monitors, only hidden icons)
+- A hidden bar is revealed only at the stretch of screen edge right under (or over) it
 - Multiple monitors
 - Taskbar at the bottom or at the top; on the left or right side the mod steps aside
+
+## How it differs from similar mods
+
+[Floating Taskbar](https://windhawk.net/mods/floating-taskbar) also floats the taskbar and offers colors, gradient, blur and corner radius, which this mod doesn't. This one is about an auto-hiding bar: forced auto-hide with a delay and click-outside, empty desktop option, width in percent, top taskbar support, and placement of the Widgets board and calendar.
 
 ## Settings
 
