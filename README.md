@@ -23,7 +23,8 @@ A [Windhawk](https://windhawk.net) mod that turns the Windows 11 taskbar into a 
 | --- | --- | --- |
 | Width | 0 | Percentage of the screen width (1-100); 0 fits the content |
 | Show the taskbar on the empty desktop | off | Keeps the bar shown on a monitor without app windows |
-| Hide delay (ms) | 1000 | Time the bar stays shown after the mouse leaves it; a click outside hides it right away |
+| Hide delay (ms) | 1000 | Time the bar stays shown after the mouse leaves it; a click outside hides it right away (on apps running as administrator this needs Windhawk 2.0) |
+| Show and hide animation | Windows slide | "Elastic bounce" replaces the Windows slide with a springy motion of the mod, at the bottom or at the top |
 
 ## Install
 
