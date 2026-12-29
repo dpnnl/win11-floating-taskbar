@@ -8,8 +8,9 @@ A [Windhawk](https://windhawk.net) mod that turns the Windows 11 taskbar into a 
 
 - Widgets, Start, apps, tray icons and clock on one rounded background
 - Auto-hide, without changing your Windows setting
-- Quick Settings, calendar, hidden icons and Widgets open just above the bar
+- Quick Settings, calendar, hidden icons and Widgets open next to the bar
 - Multiple monitors
+- Taskbar at the bottom or at the top; on the left or right side the mod steps aside
 
 ## Settings
 
@@ -17,7 +18,7 @@ A [Windhawk](https://windhawk.net) mod that turns the Windows 11 taskbar into a 
 | --- | --- | --- |
 | Width | 0 | Percentage of the screen width (1-100); 0 fits the content |
 | Show the taskbar on the empty desktop | off | Keeps the bar shown on a monitor without app windows |
-| Hide delay (ms) | 1000 | Time the bar stays shown after the mouse leaves it |
+| Hide delay (ms) | 1000 | Time the bar stays shown after the mouse leaves it; a click outside hides it right away |
 
 ## Install
 
